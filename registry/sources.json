@@ -531,7 +531,7 @@
     },
     {
       "id": "qbittorrent",
-      "repository": "Somno-25/qbittorrent-bar",
+      "repository": "Yan-nian/qbittorrent-bar",
       "path": "qbittorrent.bar",
       "author": "Somno-25",
       "license": "MIT",
